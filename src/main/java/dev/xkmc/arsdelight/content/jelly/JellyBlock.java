@@ -64,8 +64,4 @@ public class JellyBlock extends DelegateEntityBlockImpl implements IPrismaticBlo
 
 	}
 
-	public boolean isPathfindable(BlockState state, BlockGetter level, BlockPos pos, PathComputationType type) {
-		return false;
-	}
-
 }

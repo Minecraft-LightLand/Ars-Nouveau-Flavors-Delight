@@ -10,7 +10,7 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.BlockGetter;
-import net.minecraft.world.level.LevelAccessor;
+import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.phys.shapes.CollisionContext;
@@ -37,13 +37,14 @@ public class SaladFeast extends FeastBlock {
 		return s == 0 ? BASE : s == 1 ? LOW : HIGH;
 	}
 
-	protected InteractionResult takeServing(LevelAccessor level, BlockPos pos, BlockState state, Player player, InteractionHand hand) {
+	@Override
+	protected InteractionResult takeServing(Level level, BlockPos pos, BlockState state, Player player, InteractionHand hand) {
 		var ans = takeServingImpl(level, pos, state, player, hand, ADFood.HORN_ROLL.asStack(), false);
 		if (ans.consumesAction()) return ans;
 		return takeServingImpl(level, pos, state, player, hand, ADFood.BOWL_OF_WILDEN_SALAD.asStack(), true);
 	}
 
-	protected InteractionResult takeServingImpl(LevelAccessor level, BlockPos pos, BlockState state, Player player, InteractionHand hand, ItemStack serving, boolean fin) {
+	protected InteractionResult takeServingImpl(Level level, BlockPos pos, BlockState state, Player player, InteractionHand hand, ItemStack serving, boolean fin) {
 		int servings = (Integer) state.getValue(this.getServingsProperty());
 		if (servings == 0) {
 			level.playSound((Player) null, pos, SoundEvents.WOOD_BREAK, SoundSource.PLAYERS, 0.8F, 0.8F);

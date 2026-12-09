@@ -2,6 +2,7 @@ package dev.xkmc.arsdelight.content.jelly;
 
 import dev.xkmc.l2modularblock.mult.FallOnBlockMethod;
 import dev.xkmc.l2modularblock.mult.OnClickBlockMethod;
+import dev.xkmc.l2modularblock.mult.PathFindBlockMethod;
 import dev.xkmc.l2modularblock.mult.SurviveBlockMethod;
 import dev.xkmc.l2modularblock.one.RenderShapeBlockMethod;
 import dev.xkmc.l2modularblock.one.ShapeBlockMethod;
@@ -19,12 +20,14 @@ import net.minecraft.world.level.LevelReader;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.RenderShape;
 import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.pathfinder.PathComputationType;
 import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.VoxelShape;
+import org.jetbrains.annotations.Nullable;
 
-public record JellyMethod() implements FallOnBlockMethod, RenderShapeBlockMethod, OnClickBlockMethod, ShapeBlockMethod, SurviveBlockMethod {
+public record JellyMethod() implements FallOnBlockMethod, RenderShapeBlockMethod, OnClickBlockMethod, ShapeBlockMethod, SurviveBlockMethod, PathFindBlockMethod {
 
 	private static final VoxelShape SHAPE = Shapes.or(
 			Block.box(3, 0, 3, 13, 1, 13),
@@ -74,6 +77,11 @@ public record JellyMethod() implements FallOnBlockMethod, RenderShapeBlockMethod
 			jelly.makeWiggle(dir);
 		}
 		return InteractionResult.SUCCESS;
+	}
+
+	@Override
+	public @Nullable Boolean isPathfindable(BlockState blockState, PathComputationType pathComputationType) {
+		return false;
 	}
 
 }

@@ -1,3 +1,8 @@
+1.2.3
+- fix flashpine crate recipe
+- fix wilden salad interaction
+- Fix crash with L2Library 2.5.5-2.5.7
+
 1.2.2
 - Ars Elemental Integration
 - Requires Farmer's Delight 1.3
