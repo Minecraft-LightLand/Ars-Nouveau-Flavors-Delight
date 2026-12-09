@@ -1,4 +1,4 @@
-// 1.21.1	2026-10-06T01:36:51.160992	Registrate Provider for arsdelight [Registries, Data Maps, Recipes, Advancements, Loot Tables, Tags (blocks), Tags (enchantments), Tags (items), Tags (fluids), Tags (entity_types), generic_server_provider, Blockstates, Item models, Lang (en_us/en_ud), generic_client_provider, Tags (mob_effect), Tags (attribute)]
+// 1.21.1	2026-12-09T15:51:01.258465	Registrate Provider for arsdelight [Registries, Data Maps, Recipes, Advancements, Loot Tables, Tags (blocks), Tags (enchantments), Tags (items), Tags (fluids), Tags (entity_types), generic_server_provider, Blockstates, Item models, Lang (en_us/en_ud), generic_client_provider, Tags (mob_effect), Tags (attribute)]
 ebd64ebc359e0946add0c59fcdc20fdd18cb0aeb assets/arsdelight/blockstates/archwood_cabinet.json
 3d4f953cec6d7089108b23a383d90580e199201c assets/arsdelight/blockstates/bastion_crate.json
 e820dfcb544a9a6cd996f3ed2a272bc84a232ac7 assets/arsdelight/blockstates/bastion_jelly.json
@@ -375,11 +375,11 @@ f20332b67d756aecdbf8023ec6cd9b573a86d927 data/arsdelight/recipe/cutting/yellow_a
 0502f812828b5e5b3f0e575d60a66e89c527a2af data/arsdelight/recipe/dawnberry_crate.json
 06581edfe70f96782f9be27a17338c94cf8e90b2 data/arsdelight/recipe/dawnberry_pie.json
 caefd6e692c47f69f114bcc07550fb4a5d6b02f5 data/arsdelight/recipe/dawnberry_pie_from_slices.json
-6daf1becda4926ad0c7513e6671348a82ec195ec data/arsdelight/recipe/dawnberry_pod.json
+4e80e8342e61749ecb3aff4d3fc8f616319af1f3 data/arsdelight/recipe/dawnberry_pod.json
 5f85da6892b37083a9d8e1b9a229bf4296343c12 data/arsdelight/recipe/flashpine_crate.json
 ef3e2042b25532e93312660f2ff8bf07a41c5d32 data/arsdelight/recipe/flashpine_pie.json
 2c4b33b0e274da94d9b88b4ceeada6ada1da47c2 data/arsdelight/recipe/flashpine_pie_from_slices.json
-bc55b45cafccebc552bed038915ce8159cfdfb02 data/arsdelight/recipe/flashpine_pod.json
+1bc8c9b79a4fa272c59a877d107cd37e297688e1 data/arsdelight/recipe/flashpine_pod.json
 09d7d4874f2877ba6f905d8830e89dc1021f6be1 data/arsdelight/recipe/frostaya_crate.json
 02fbe096c3f98440197c02179a20a684cd9c88ea data/arsdelight/recipe/frostaya_pie.json
 b6cb423148f8639d91495fe783fc79df34e2f25b data/arsdelight/recipe/frostaya_pie_from_slices.json
@@ -399,7 +399,7 @@ d40d4391c926b80346b82d72962f1d29a2aefa11 data/arsdelight/recipe/grilled_wilden_s
 28eca7b695812bab216af800c6f954f70a712ee2 data/arsdelight/recipe/lightchee_crate.json
 16bede25c109bf3e48ba0e4b9400cd30504d6bcb data/arsdelight/recipe/lightchee_pie.json
 2f0e3bcf486aa094c6a38e911d814a26dd5fbfe5 data/arsdelight/recipe/lightchee_pie_from_slices.json
-00006df113779ea68b8e7aefb8e3c3a76f930461 data/arsdelight/recipe/lightchee_pod.json
+abffcfe5e13be111fbeefd20fe9d6e7fc446410d data/arsdelight/recipe/lightchee_pod.json
 850d471a317507b8605f4a3822679ff65a0552e2 data/arsdelight/recipe/mendosteen_crate.json
 26af42d710c95a59e6e47912bfc67a5a2c85ac52 data/arsdelight/recipe/mendosteen_pie.json
 2e800c34324070c7984ef9e3cea55a7c49316e50 data/arsdelight/recipe/mendosteen_pie_from_slices.json

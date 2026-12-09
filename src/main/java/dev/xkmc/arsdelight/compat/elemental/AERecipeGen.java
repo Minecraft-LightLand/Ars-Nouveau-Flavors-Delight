@@ -70,7 +70,7 @@ public class AERecipeGen {
 				.define('A', source)
 				.save(out);
 
-		RecipeGen.unlock(pvd, ShapelessRecipeBuilder.shapeless(category, source)::unlockedBy, output.asItem())
+		RecipeGen.unlock(pvd, ShapelessRecipeBuilder.shapeless(category, source, 9)::unlockedBy, output.asItem())
 				.requires(output)
 				.save(out, pvd.safeId(source));
 	}

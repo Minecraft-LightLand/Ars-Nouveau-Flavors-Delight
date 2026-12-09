@@ -37,6 +37,7 @@ public class SaladFeast extends FeastBlock {
 		return s == 0 ? BASE : s == 1 ? LOW : HIGH;
 	}
 
+	@Override
 	protected ItemInteractionResult takeServing(LevelAccessor level, BlockPos pos, BlockState state, Player player, InteractionHand hand) {
 		var ans = takeServingImpl(level, pos, state, player, hand, ADFood.HORN_ROLL.asStack(), false);
 		if (ans.consumesAction()) return ans;
